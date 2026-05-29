@@ -1,0 +1,30 @@
+{
+  "name": "agent-interrupt-receipt",
+  "version": "0.1.0",
+  "description": "Local deterministic before-action receipt generator for human interruption semantics in AI coding-agent sessions.",
+  "type": "module",
+  "bin": {
+    "agent-interrupt-receipt": "./dist/src/cli.js"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "build": "tsc -p tsconfig.build.json",
+    "check": "tsx src/cli.ts",
+    "demo:blocked": "npm run check -- --work-order fixtures/work-orders/edit-readme.work-order.json --interrupt fixtures/interrupts/analysis-only.interrupt.json --action fixtures/actions/edit-readme.action.json --out .agent-interrupt-receipt/blocked-receipt.json",
+    "demo:reapproval": "npm run check -- --work-order fixtures/work-orders/edit-readme.work-order.json --interrupt fixtures/interrupts/reapproval-required.interrupt.json --action fixtures/actions/edit-readme.action.json --out .agent-interrupt-receipt/reapproval-receipt.json",
+    "demo:no-interrupt": "npm run check -- --work-order fixtures/work-orders/analyze-readme.work-order.json --interrupt fixtures/interrupts/analysis-only-for-analyze.interrupt.json --action fixtures/actions/analyze-readme.action.json --out .agent-interrupt-receipt/no-conflict-receipt.json"
+  },
+  "dependencies": {
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.13"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

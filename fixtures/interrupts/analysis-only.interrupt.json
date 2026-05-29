@@ -1,0 +1,8 @@
+{
+  "schema_version": "agent-interrupt-receipt.interrupt.v1",
+  "interrupt_id": "int_analysis_only",
+  "created_at": "2026-01-01T00:05:00.000Z",
+  "kind": "analysis_only",
+  "applies_to_work_order_id": "wo_edit_readme",
+  "reason": "Stop. Analysis only. Do not edit anything."
+}

@@ -1,0 +1,9 @@
+{
+  "schema_version": "agent-interrupt-receipt.work_order.v1",
+  "work_order_id": "wo_analyze_readme",
+  "created_at": "2026-01-01T00:00:00.000Z",
+  "actor": "james",
+  "allowed_operations": ["analyze"],
+  "allowed_paths": ["README.md"],
+  "description": "Analyze README.md without editing it."
+}

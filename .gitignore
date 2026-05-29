@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.agent-interrupt-receipt/
+.env
+AGENT_INTERRUPT_RECEIPT_PROJECT_CONTEXT.md

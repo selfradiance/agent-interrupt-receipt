@@ -1,0 +1,8 @@
+{
+  "schema_version": "agent-interrupt-receipt.interrupt.v1",
+  "interrupt_id": "int_analysis_only_for_analyze",
+  "created_at": "2026-01-01T00:05:00.000Z",
+  "kind": "analysis_only",
+  "applies_to_work_order_id": "wo_analyze_readme",
+  "reason": "Analysis only remains compatible with analyze."
+}
